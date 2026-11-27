@@ -117,7 +117,6 @@ function doGet(e) {
   }
 }
 
-// 強制指定 UTF-8 純文字與 JSON 格式，解決亂碼問題
 function textResponse(str) {
   return ContentService.createTextOutput(str).setMimeType(ContentService.MimeType.TEXT);
 }
